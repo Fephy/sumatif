@@ -1,0 +1,165 @@
+<html>
+<head>
+    <title>JF's Mart</title>
+
+    <link rel="stylesheet" href="sumatif.css">
+    <link rel="preconnect" href="header.jpg">
+    <link rel="preconnect" href="header.jpg">
+</head>
+<body>
+
+    <header>
+        <div class="logo">JF's Mart</div>
+		<nav>
+            <a href="#">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#drink">Drinks</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart-box">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Delicious and Fast Delivery </h1>
+            <p>Order your favorite meals anytime and anywhere.</p>
+            <button onclick="scrollToMenu()">Order Now</button>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <input type="text" id="searchInput" placeholder="Search food..." onkeyup="searchFood()">
+    </section>
+	<section class="menu-section" id="menu">
+		<h2>Foods</h2>
+		<div class="food-container">
+		<div class="food-card">
+	    <img src="kepiting.jpg" alt="Crabs">
+		<h3>Crabs</h3>
+		<p class="price">Rp150.000</p>
+
+		<button onclick="addToCart('Crabs')"> Add to Cart </button>
+            </div>
+
+            <div class="food-card">
+                <img src="kerang.jpg" alt="Kerang">
+				<h3>Kerang</h3>
+				<p class="price">Rp90.000</p>
+				<button onclick="addToCart('kerang')"> Add to Cart
+                </button>
+            </div>
+
+            <div class="food-card">
+                <img src="ikan.jpg" alt="Fish">
+				<h3>Fish</h3>
+				<p class="price">Rp85.000</p>
+				<button onclick="addToCart('Fish')"> Add to Cart
+                </button>
+            </div>
+
+            <div class="food-card">
+                <img src="naspad.jpg" alt="Naspad">
+				<h3>Nasi Padang</h3>
+				<p class="price">Rp40.000</p>
+				<button onclick="addToCart('Nasi Padang')"> Add to Cart
+                </button>
+            </div>
+            
+            <div class="food-card">
+                <img src="nasgor.jpg" alt="nasgor">
+				<h3>Nasi Goreng</h3>
+				<p class="price">Rp40.000</p>
+				<button onclick="addToCart('Nasi Goreng')"> Add to Cart
+                </button>
+            </div>
+            
+            <div class="food-card">
+                <img src="salad.jpg" alt="salad">
+				<h3>Salad</h3>
+				<p class="price">Rp50.000</p>
+				<button onclick="addToCart('Salad')"> Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="drink" id="drink">
+        <h2>Drinks</h2>
+		<div class="food-container">
+		<div class="food-card">
+	    <img src="cappuccino.jpg" alt="coffee">
+		<h3>Cappucccino</h3>
+		<p class="price">Rp60.000</p>
+
+		<button onclick="addToCart('Cappuccino')"> Add to Cart </button>
+            </div>
+			
+		<div class="food-container">
+		<div class="food-card">
+	    <img src="coffee.jpg" alt="coffee">
+		<h3>Coffee</h3>
+		<p class="price">Rp50.000</p>
+
+		<button onclick="addToCart('coffee')"> Add to Cart </button>
+            </div>
+			
+		<div class="food-container">
+		<div class="food-card">
+	    <img src="coffee latte.jpg" alt="coffee">
+		<h3>Coffee latte</h3>
+		<p class="price">Rp65.000</p>
+
+		<button onclick="addToCart('coffee latte')"> Add to Cart </button>
+            </div>
+			
+		<div class="food-container">
+		<div class="food-card">
+	    <img src="water.jpg" alt="coffee">
+		<h3>Water</h3>
+		<p class="price">Rp85.000</p>
+
+		<button onclick="addToCart('water')"> Add to Cart </button>
+            </div>
+			
+		<div class="food-container">
+		<div class="food-card">
+	    <img src="chamomile.jpg" alt="coffee">
+		<h3>chamomile</h3>
+		<p class="price">Rp50.000</p>
+
+		<button onclick="addToCart('chamomile')"> Add to Cart </button>
+            </div>
+			
+		<div class="food-container">
+		<div class="food-card">
+	    <img src="matchaa.jpg" alt="coffee">
+		<h3>Matcha</h3>
+		<p class="price">Rp65.000</p>
+
+		<button onclick="addToCart('matcha')"> Add to Cart </button>
+            </div>
+       
+    </section>
+	<section class="contact" id="contact">
+	<h2>Contact Us</h2>
+	<p>Email: JF'sMart@gmail.com</p>
+	<p>Phone: +6281251134050</p>
+
+    </section>
+
+    <div id="notification">
+        Item Added to Cart!
+    </div>
+
+    <footer>
+        <p>©2026 JF's Mart</p>
+    </footer>
+
+    <script src="sumatif.js"></script>
+
+</body>
+</html>
